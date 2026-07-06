@@ -23,7 +23,7 @@ Para o cálculo da performance de aprendizado, desenvolvi medidas em DAX para ga
 ![Cálculo da medida de acerto](assets/medida_acerto.png)
 
 ## Visualização dos Resultados
-Abaixo, apresento os dashboards desenvolvidos no Power BI para monitoramento das métricas:
+Abaixo, apresento o dashboard desenvolvidos no Power BI para monitoramento das métricas:
 
 ### Visão Geral
 ![Dashboard de Visão Geral](assets/visao_geral.png)
