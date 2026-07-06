@@ -1,0 +1,20 @@
+# --- Python ---
+# Pastas de cache e ambientes virtuais
+__pycache__/
+*.pyc
+venv/
+.env/
+.venv/
+
+# --- Power BI ---
+# Evita subir arquivos de backup temporários do Power BI
+*.pbix.bak
+
+# --- Banco de Dados e Dados ---
+# Geralmente não queremos subir o banco de dados original por ser pesado ou sensível
+# Você pode descomentar a linha abaixo se quiser ignorar o banco de dados:
+# collection.anki2
+
+# Arquivos de sistema (evita subir lixo do Windows/macOS)
+.DS_Store
+Thumbs.db
